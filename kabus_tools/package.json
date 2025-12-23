@@ -1,0 +1,25 @@
+{
+  "name": "kabus22_tools",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "url": "git://github.com/iseeeva/kabus22.git"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "start:dev": "tsx src/index.ts",
+    "ts:build": "tsc",
+    "ts:watch": "tsc -w",
+    "ts:check": "tsc --noEmit",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint --fix src/**/*.ts"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "6.7.1",
+    "@types/node": "24.0.0",
+    "eslint": "9.39.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3"
+  }
+}
